@@ -57,5 +57,9 @@ To publish a held price after checking it: `python app.py approve 10`
 - Move price history into SQL
 - Test on real messages, basic phones and larger volumes
 
+## 🔗 Live pages
+- [Price list](https://saipuneethrokkam.github.io/crop-prices/)
+- [Held for checking](https://saipuneethrokkam.github.io/crop-prices/review.html)
+
 ## 👤 Author
 **R M Sai Puneeth**
