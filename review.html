@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font:17px 'Segoe UI',sans-serif;margin:0 auto;padding:12px;max-width:800px;background:#f4f8ef;color:#1f2a22}
+h2{background:#14432a;color:#fff;padding:16px;margin:0 0 12px;border-radius:10px;border-bottom:5px solid #e8a317;text-align:center}
+input{box-sizing:border-box;width:100%;font-size:17px;padding:12px;border:2px solid #14432a;border-radius:8px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+th{background:#14432a;color:#fff;padding:10px 6px;text-align:left}
+td{padding:9px 6px;border-bottom:1px solid #dde6d8}
+tr:nth-child(even){background:#eaf3e2}
+td:last-child{font-weight:bold;color:#14432a}
+</style>
+<h2>Held for checking</h2>
+<input placeholder="Search crop or market" oninput="find(this.value)">
+<table><tr><th>ID</th><th>Message</th><th>₹ per quintal</th></tr><tr><td>10</td><td>టమాటా 1st quality 190 kurnool</td><td>190.0</td></tr><tr><td>20</td><td>టమాటా first 190 kurnool</td><td>190.0</td></tr><tr><td>30</td><td>mirchi second 720 adoni</td><td>720.0</td></tr><tr><td>40</td><td>onion 1st 240 kurnool</td><td>240.0</td></tr><tr><td>50</td><td>టమాటా 2nd 150 kurnool</td><td>150.0</td></tr><tr><td>60</td><td>tamata 1st quality 180 adoni</td><td>180.0</td></tr><tr><td>70</td><td>chilli 2nd 750 adoni</td><td>750.0</td></tr><tr><td>80</td><td>ulli first 230 kurnool</td><td>230.0</td></tr><tr><td>90</td><td>mirchi 2nd 740 adoni</td><td>740.0</td></tr><tr><td>100</td><td>onion 2nd quality 210 kurnool</td><td>210.0</td></tr><tr><td>110</td><td>టమాటా 2nd 140 nandyal</td><td>140.0</td></tr><tr><td>120</td><td>onion 2nd 200 kurnool</td><td>200.0</td></tr><tr><td>130</td><td>టమాటా 2nd quality 140 adoni</td><td>140.0</td></tr><tr><td>140</td><td>tomato 1st 190 adoni</td><td>190.0</td></tr><tr><td>150</td><td>ulli second 190 adoni</td><td>190.0</td></tr><tr><td>160</td><td>టమాటా 1st quality 190 nandyal</td><td>190.0</td></tr><tr><td>170</td><td>మిర్చి 1st 940 kurnool</td><td>940.0</td></tr><tr><td>180</td><td>onion 2nd quality 200 adoni</td><td>200.0</td></tr><tr><td>190</td><td>మిర్చి first 890 kurnool</td><td>890.0</td></tr><tr><td>200</td><td>ఉల్లి 2nd quality 210 adoni</td><td>210.0</td></tr></table>
+<script>
+function find(t) {
+  var rows = document.getElementsByTagName("tr");
+  for (var i = 1; i < rows.length; i++)
+    rows[i].style.display = rows[i].textContent.toLowerCase().indexOf(t.toLowerCase()) >= 0 ? "" : "none";
+}
+</script>

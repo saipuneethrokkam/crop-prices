@@ -1,0 +1,10 @@
+prices.db
+web/
+__pycache__/
+.env
+
+key.txt
+
+key.txt
+venv/
+web/

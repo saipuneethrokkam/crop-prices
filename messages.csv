@@ -1,0 +1,201 @@
+id,msg,crop,quality,market,price,unit,bad
+1,tomato 2nd quality 140 per 10kg kurnool,tomato,2nd,kurnool,140,10kg,0
+2,టమాటా 1st quality 17/kg nandyal,tomato,1st,nandyal,17,kg,0
+3,tamata 1st 180 per 10kg nandyal,tomato,1st,nandyal,180,10kg,0
+4,mirchi 2nd 68/kg adoni,chilli,2nd,adoni,68,kg,0
+5,ulli second 190 per 10kg kurnool,onion,2nd,kurnool,190,10kg,0
+6,onion second 1900 nandyal,onion,2nd,nandyal,1900,quintal,0
+7,ఉల్లి 1st 2500 nandyal,onion,1st,nandyal,2500,quintal,0
+8,mirchi 1st quality 940 per 10kg nandyal,chilli,1st,nandyal,940,10kg,0
+9,ulli first 250 per 10kg nandyal,onion,1st,nandyal,250,10kg,0
+10,టమాటా 1st quality 190 kurnool,tomato,1st,kurnool,190,quintal,1
+11,tamata 2nd 1500 adoni,tomato,2nd,adoni,1500,quintal,0
+12,ulli first 25/kg nandyal,onion,1st,nandyal,25,kg,0
+13,ulli 2nd quality 1900 kurnool,onion,2nd,kurnool,1900,quintal,0
+14,onion 1st 250 per 10kg adoni,onion,1st,adoni,250,10kg,0
+15,chilli 2nd 680 per 10kg nandyal,chilli,2nd,nandyal,680,10kg,0
+16,మిర్చి 1st 95/kg adoni,chilli,1st,adoni,95,kg,0
+17,టమాటా 2nd quality 1400 adoni,tomato,2nd,adoni,1400,quintal,0
+18,టమాటా 1st quality 17/kg kurnool,tomato,1st,kurnool,17,kg,0
+19,మిర్చి second 7600 nandyal,chilli,2nd,nandyal,7600,quintal,0
+20,టమాటా first 190 kurnool,tomato,1st,kurnool,190,quintal,1
+21,tomato 1st quality 1900 adoni,tomato,1st,adoni,1900,quintal,0
+22,ulli 1st 250 per 10kg adoni,onion,1st,adoni,250,10kg,0
+23,mirchi 2nd 680 per 10kg kurnool,chilli,2nd,kurnool,680,10kg,0
+24,మిర్చి second 6800 nandyal,chilli,2nd,nandyal,6800,quintal,0
+25,tomato 2nd quality 1500 kurnool,tomato,2nd,kurnool,1500,quintal,0
+26,ఉల్లి first 230 per 10kg nandyal,onion,1st,nandyal,230,10kg,0
+27,chilli 2nd quality 7600 kurnool,chilli,2nd,kurnool,7600,quintal,0
+28,onion 1st quality 250 per 10kg kurnool,onion,1st,kurnool,250,10kg,0
+29,ఉల్లి 2nd quality 210 per 10kg nandyal,onion,2nd,nandyal,210,10kg,0
+30,mirchi second 720 adoni,chilli,2nd,adoni,720,quintal,1
+31,tamata 2nd quality 1500 nandyal,tomato,2nd,nandyal,1500,quintal,0
+32,ఉల్లి 1st quality 2500 adoni,onion,1st,adoni,2500,quintal,0
+33,onion first 2600 kurnool,onion,1st,kurnool,2600,quintal,0
+34,mirchi 2nd quality 7000 kurnool,chilli,2nd,kurnool,7000,quintal,0
+35,మిర్చి 1st quality 9500 adoni,chilli,1st,adoni,9500,quintal,0
+36,tomato 2nd 14/kg nandyal,tomato,2nd,nandyal,14,kg,0
+37,ఉల్లి 1st 25/kg nandyal,onion,1st,nandyal,25,kg,0
+38,ulli first 240 per 10kg adoni,onion,1st,adoni,240,10kg,0
+39,tomato 1st 1900 kurnool,tomato,1st,kurnool,1900,quintal,0
+40,onion 1st 240 kurnool,onion,1st,kurnool,240,quintal,1
+41,మిర్చి 2nd 680 per 10kg adoni,chilli,2nd,adoni,680,10kg,0
+42,chilli 2nd 700 per 10kg kurnool,chilli,2nd,kurnool,700,10kg,0
+43,tomato second 15/kg kurnool,tomato,2nd,kurnool,15,kg,0
+44,tomato 1st 19/kg adoni,tomato,1st,adoni,19,kg,0
+45,మిర్చి second 7300 adoni,chilli,2nd,adoni,7300,quintal,0
+46,tomato 1st 1700 kurnool,tomato,1st,kurnool,1700,quintal,0
+47,mirchi second 75/kg nandyal,chilli,2nd,nandyal,75,kg,0
+48,mirchi 1st quality 8800 adoni,chilli,1st,adoni,8800,quintal,0
+49,టమాటా 1st 1800 nandyal,tomato,1st,nandyal,1800,quintal,0
+50,టమాటా 2nd 150 kurnool,tomato,2nd,kurnool,150,quintal,1
+51,మిర్చి 2nd 75/kg nandyal,chilli,2nd,nandyal,75,kg,0
+52,మిర్చి first 880 per 10kg kurnool,chilli,1st,kurnool,880,10kg,0
+53,tomato 2nd quality 1500 adoni,tomato,2nd,adoni,1500,quintal,0
+54,మిర్చి 2nd 6900 adoni,chilli,2nd,adoni,6900,quintal,0
+55,chilli 2nd 69/kg nandyal,chilli,2nd,nandyal,69,kg,0
+56,tamata 1st 18/kg adoni,tomato,1st,adoni,18,kg,0
+57,chilli 2nd 67/kg kurnool,chilli,2nd,kurnool,67,kg,0
+58,tamata first 18/kg adoni,tomato,1st,adoni,18,kg,0
+59,chilli 1st 9000 kurnool,chilli,1st,kurnool,9000,quintal,0
+60,tamata 1st quality 180 adoni,tomato,1st,adoni,180,quintal,1
+61,ఉల్లి 2nd quality 190 per 10kg nandyal,onion,2nd,nandyal,190,10kg,0
+62,chilli 2nd 74/kg adoni,chilli,2nd,adoni,74,kg,0
+63,మిర్చి first 940 per 10kg kurnool,chilli,1st,kurnool,940,10kg,0
+64,onion first 260 per 10kg nandyal,onion,1st,nandyal,260,10kg,0
+65,మిర్చి 1st 8400 kurnool,chilli,1st,kurnool,8400,quintal,0
+66,tomato second 150 per 10kg adoni,tomato,2nd,adoni,150,10kg,0
+67,chilli first 87/kg adoni,chilli,1st,adoni,87,kg,0
+68,మిర్చి 1st 900 per 10kg nandyal,chilli,1st,nandyal,900,10kg,0
+69,onion first 2400 adoni,onion,1st,adoni,2400,quintal,0
+70,chilli 2nd 750 adoni,chilli,2nd,adoni,750,quintal,1
+71,chilli 2nd quality 730 per 10kg kurnool,chilli,2nd,kurnool,730,10kg,0
+72,మిర్చి 1st 870 per 10kg adoni,chilli,1st,adoni,870,10kg,0
+73,mirchi first 90/kg kurnool,chilli,1st,kurnool,90,kg,0
+74,టమాటా 1st 180 per 10kg nandyal,tomato,1st,nandyal,180,10kg,0
+75,onion 2nd 210 per 10kg adoni,onion,2nd,adoni,210,10kg,0
+76,టమాటా 2nd 1400 kurnool,tomato,2nd,kurnool,1400,quintal,0
+77,onion second 2100 kurnool,onion,2nd,kurnool,2100,quintal,0
+78,tomato first 18/kg nandyal,tomato,1st,nandyal,18,kg,0
+79,mirchi 2nd 7400 kurnool,chilli,2nd,kurnool,7400,quintal,0
+80,ulli first 230 kurnool,onion,1st,kurnool,230,quintal,1
+81,ulli 2nd 21/kg adoni,onion,2nd,adoni,21,kg,0
+82,ulli 1st quality 23/kg adoni,onion,1st,adoni,23,kg,0
+83,tomato 1st 17/kg nandyal,tomato,1st,nandyal,17,kg,0
+84,onion 1st 26/kg adoni,onion,1st,adoni,26,kg,0
+85,tomato 1st 1700 nandyal,tomato,1st,nandyal,1700,quintal,0
+86,onion second 21/kg kurnool,onion,2nd,kurnool,21,kg,0
+87,ulli 1st 240 per 10kg nandyal,onion,1st,nandyal,240,10kg,0
+88,chilli first 95/kg nandyal,chilli,1st,nandyal,95,kg,0
+89,tamata 1st 18/kg adoni,tomato,1st,adoni,18,kg,0
+90,mirchi 2nd 740 adoni,chilli,2nd,adoni,740,quintal,1
+91,chilli 2nd quality 6900 kurnool,chilli,2nd,kurnool,6900,quintal,0
+92,mirchi 2nd 69/kg nandyal,chilli,2nd,nandyal,69,kg,0
+93,టమాటా 1st quality 17/kg kurnool,tomato,1st,kurnool,17,kg,0
+94,onion 1st quality 240 per 10kg adoni,onion,1st,adoni,240,10kg,0
+95,chilli 2nd 710 per 10kg adoni,chilli,2nd,adoni,710,10kg,0
+96,ulli 2nd quality 200 per 10kg kurnool,onion,2nd,kurnool,200,10kg,0
+97,mirchi 1st 8700 kurnool,chilli,1st,kurnool,8700,quintal,0
+98,chilli 2nd quality 7700 adoni,chilli,2nd,adoni,7700,quintal,0
+99,ulli second 2000 nandyal,onion,2nd,nandyal,2000,quintal,0
+100,onion 2nd quality 210 kurnool,onion,2nd,kurnool,210,quintal,1
+101,tomato first 19/kg nandyal,tomato,1st,nandyal,19,kg,0
+102,టమాటా first 1700 kurnool,tomato,1st,kurnool,1700,quintal,0
+103,ulli first 240 per 10kg nandyal,onion,1st,nandyal,240,10kg,0
+104,tomato 1st 170 per 10kg kurnool,tomato,1st,kurnool,170,10kg,0
+105,ulli 1st 230 per 10kg nandyal,onion,1st,nandyal,230,10kg,0
+106,ulli second 2100 nandyal,onion,2nd,nandyal,2100,quintal,0
+107,టమాటా 1st 190 per 10kg kurnool,tomato,1st,kurnool,190,10kg,0
+108,టమాటా 1st 180 per 10kg kurnool,tomato,1st,kurnool,180,10kg,0
+109,tomato 2nd 15/kg kurnool,tomato,2nd,kurnool,15,kg,0
+110,టమాటా 2nd 140 nandyal,tomato,2nd,nandyal,140,quintal,1
+111,tomato 1st quality 190 per 10kg adoni,tomato,1st,adoni,190,10kg,0
+112,onion 1st 2600 adoni,onion,1st,adoni,2600,quintal,0
+113,tamata second 140 per 10kg adoni,tomato,2nd,adoni,140,10kg,0
+114,tomato first 180 per 10kg adoni,tomato,1st,adoni,180,10kg,0
+115,tomato 2nd 140 per 10kg kurnool,tomato,2nd,kurnool,140,10kg,0
+116,tamata first 180 per 10kg kurnool,tomato,1st,kurnool,180,10kg,0
+117,టమాటా first 1800 kurnool,tomato,1st,kurnool,1800,quintal,0
+118,mirchi 2nd 700 per 10kg kurnool,chilli,2nd,kurnool,700,10kg,0
+119,ulli 2nd quality 1900 kurnool,onion,2nd,kurnool,1900,quintal,0
+120,onion 2nd 200 kurnool,onion,2nd,kurnool,200,quintal,1
+121,ulli 2nd quality 190 per 10kg adoni,onion,2nd,adoni,190,10kg,0
+122,ulli 2nd quality 200 per 10kg kurnool,onion,2nd,kurnool,200,10kg,0
+123,chilli 2nd 75/kg kurnool,chilli,2nd,kurnool,75,kg,0
+124,tamata 2nd quality 1500 kurnool,tomato,2nd,kurnool,1500,quintal,0
+125,mirchi first 88/kg nandyal,chilli,1st,nandyal,88,kg,0
+126,tamata 2nd 15/kg nandyal,tomato,2nd,nandyal,15,kg,0
+127,tamata first 1900 kurnool,tomato,1st,kurnool,1900,quintal,0
+128,onion 2nd 21/kg adoni,onion,2nd,adoni,21,kg,0
+129,tomato first 180 per 10kg nandyal,tomato,1st,nandyal,180,10kg,0
+130,టమాటా 2nd quality 140 adoni,tomato,2nd,adoni,140,quintal,1
+131,mirchi 1st quality 9300 adoni,chilli,1st,adoni,9300,quintal,0
+132,chilli 1st 91/kg adoni,chilli,1st,adoni,91,kg,0
+133,tomato 1st 1800 adoni,tomato,1st,adoni,1800,quintal,0
+134,ulli second 19/kg kurnool,onion,2nd,kurnool,19,kg,0
+135,chilli 1st 900 per 10kg nandyal,chilli,1st,nandyal,900,10kg,0
+136,ఉల్లి 2nd 19/kg nandyal,onion,2nd,nandyal,19,kg,0
+137,tomato 2nd 1400 kurnool,tomato,2nd,kurnool,1400,quintal,0
+138,chilli first 85/kg adoni,chilli,1st,adoni,85,kg,0
+139,mirchi 1st quality 940 per 10kg nandyal,chilli,1st,nandyal,940,10kg,0
+140,tomato 1st 190 adoni,tomato,1st,adoni,190,quintal,1
+141,onion first 2400 adoni,onion,1st,adoni,2400,quintal,0
+142,mirchi first 8800 kurnool,chilli,1st,kurnool,8800,quintal,0
+143,ఉల్లి 1st 250 per 10kg kurnool,onion,1st,kurnool,250,10kg,0
+144,tomato 1st 1800 adoni,tomato,1st,adoni,1800,quintal,0
+145,టమాటా 1st 19/kg kurnool,tomato,1st,kurnool,19,kg,0
+146,టమాటా 2nd 14/kg kurnool,tomato,2nd,kurnool,14,kg,0
+147,టమాటా 2nd quality 150 per 10kg kurnool,tomato,2nd,kurnool,150,10kg,0
+148,mirchi 1st 860 per 10kg nandyal,chilli,1st,nandyal,860,10kg,0
+149,ఉల్లి second 21/kg adoni,onion,2nd,adoni,21,kg,0
+150,ulli second 190 adoni,onion,2nd,adoni,190,quintal,1
+151,tamata 2nd quality 1400 nandyal,tomato,2nd,nandyal,1400,quintal,0
+152,ulli 1st quality 25/kg kurnool,onion,1st,kurnool,25,kg,0
+153,tamata 1st quality 180 per 10kg kurnool,tomato,1st,kurnool,180,10kg,0
+154,mirchi 2nd 7200 nandyal,chilli,2nd,nandyal,7200,quintal,0
+155,tomato 1st 17/kg kurnool,tomato,1st,kurnool,17,kg,0
+156,టమాటా 1st 180 per 10kg adoni,tomato,1st,adoni,180,10kg,0
+157,టమాటా 1st 1900 nandyal,tomato,1st,nandyal,1900,quintal,0
+158,chilli 1st 8600 adoni,chilli,1st,adoni,8600,quintal,0
+159,chilli first 8800 adoni,chilli,1st,adoni,8800,quintal,0
+160,టమాటా 1st quality 190 nandyal,tomato,1st,nandyal,190,quintal,1
+161,మిర్చి second 71/kg kurnool,chilli,2nd,kurnool,71,kg,0
+162,ulli second 20/kg adoni,onion,2nd,adoni,20,kg,0
+163,onion second 2000 nandyal,onion,2nd,nandyal,2000,quintal,0
+164,ulli 2nd quality 200 per 10kg kurnool,onion,2nd,kurnool,200,10kg,0
+165,ulli 2nd 19/kg kurnool,onion,2nd,kurnool,19,kg,0
+166,tomato second 1400 nandyal,tomato,2nd,nandyal,1400,quintal,0
+167,టమాటా 1st quality 180 per 10kg nandyal,tomato,1st,nandyal,180,10kg,0
+168,tomato 2nd quality 1500 nandyal,tomato,2nd,nandyal,1500,quintal,0
+169,mirchi 1st quality 85/kg kurnool,chilli,1st,kurnool,85,kg,0
+170,మిర్చి 1st 940 kurnool,chilli,1st,kurnool,940,quintal,1
+171,tomato 2nd 14/kg nandyal,tomato,2nd,nandyal,14,kg,0
+172,మిర్చి 2nd quality 730 per 10kg kurnool,chilli,2nd,kurnool,730,10kg,0
+173,onion second 19/kg kurnool,onion,2nd,kurnool,19,kg,0
+174,onion second 19/kg adoni,onion,2nd,adoni,19,kg,0
+175,టమాటా 2nd quality 150 per 10kg adoni,tomato,2nd,adoni,150,10kg,0
+176,ulli 2nd 21/kg nandyal,onion,2nd,nandyal,21,kg,0
+177,mirchi 1st quality 8800 adoni,chilli,1st,adoni,8800,quintal,0
+178,tamata first 19/kg adoni,tomato,1st,adoni,19,kg,0
+179,chilli 2nd quality 6700 nandyal,chilli,2nd,nandyal,6700,quintal,0
+180,onion 2nd quality 200 adoni,onion,2nd,adoni,200,quintal,1
+181,onion 1st quality 2600 nandyal,onion,1st,nandyal,2600,quintal,0
+182,మిర్చి 2nd quality 68/kg adoni,chilli,2nd,adoni,68,kg,0
+183,ఉల్లి 2nd 19/kg nandyal,onion,2nd,nandyal,19,kg,0
+184,టమాటా 1st quality 1900 kurnool,tomato,1st,kurnool,1900,quintal,0
+185,ulli 1st 250 per 10kg kurnool,onion,1st,kurnool,250,10kg,0
+186,ulli first 260 per 10kg kurnool,onion,1st,kurnool,260,10kg,0
+187,mirchi 2nd quality 760 per 10kg nandyal,chilli,2nd,nandyal,760,10kg,0
+188,tamata 1st quality 1700 kurnool,tomato,1st,kurnool,1700,quintal,0
+189,tomato first 1900 kurnool,tomato,1st,kurnool,1900,quintal,0
+190,మిర్చి first 890 kurnool,chilli,1st,kurnool,890,quintal,1
+191,chilli 2nd 69/kg nandyal,chilli,2nd,nandyal,69,kg,0
+192,మిర్చి 1st quality 940 per 10kg nandyal,chilli,1st,nandyal,940,10kg,0
+193,ఉల్లి second 2100 nandyal,onion,2nd,nandyal,2100,quintal,0
+194,onion first 27/kg kurnool,onion,1st,kurnool,27,kg,0
+195,tamata first 190 per 10kg adoni,tomato,1st,adoni,190,10kg,0
+196,టమాటా second 15/kg nandyal,tomato,2nd,nandyal,15,kg,0
+197,onion second 2100 nandyal,onion,2nd,nandyal,2100,quintal,0
+198,tomato 1st quality 190 per 10kg adoni,tomato,1st,adoni,190,10kg,0
+199,మిర్చి 2nd quality 76/kg kurnool,chilli,2nd,kurnool,76,kg,0
+200,ఉల్లి 2nd quality 210 adoni,onion,2nd,adoni,210,quintal,1
